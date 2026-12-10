@@ -60,7 +60,7 @@ const PrintFacture = () => {
                         <p>Téléphone: 028 37 67 09 / 028 37 78 11</p>
                         <p>Email: etslectronic@gmail.com</p>
                         <p>RC: 09/00 4054926A09</p>
-                        <p>NIF: 28409010316619409000 </p>
+                        <p>NIF: 2840901031661940900 </p>
                     </div>
 
                     <div>
